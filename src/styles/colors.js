@@ -1,0 +1,71 @@
+export const colors = {
+  primary: '#0066CC',
+  primaryLight: '#E6F3FF',
+  primaryDark: '#0052A3',
+  secondary: '#00A896',
+  secondaryLight: '#E6F9F5',
+  secondaryDark: '#00867A',
+  background: '#FAFBFC',
+  surface: '#FFFFFF',
+  cardBackground: '#FFFFFF',
+  scaffoldBackground: '#F8F9FA',
+  textPrimary: '#1A1D23',
+  textSecondary: '#6B7280',
+  textTertiary: '#9CA3AF',
+  textOnPrimary: '#FFFFFF',
+  textOnSecondary: '#FFFFFF',
+  textOnError: '#FFFFFF',
+  success: '#10B981',
+  successLight: '#D1FAE5',
+  warning: '#F59E0B',
+  warningLight: '#FEF3C7',
+  error: '#EF4444',
+  errorLight: '#FEE2E2',
+  info: '#3B82F6',
+  infoLight: '#DBEAFE',
+  gray50: '#F9FAFB',
+  gray100: '#F3F4F6',
+  gray200: '#E5E7EB',
+  gray300: '#D1D5DB',
+  gray400: '#9CA3AF',
+  gray500: '#6B7280',
+  gray600: '#4B5563',
+  gray700: '#374151',
+  gray800: '#1F2937',
+  gray900: '#111827',
+  border: '#E5E7EB',
+  divider: '#F3F4F6',
+  outline: '#D1D5DB',
+  chatBubblePatient: '#E6F3FF',
+  chatBubbleAdmin: '#F3F4F6',
+  chatBubbleMe: '#0066CC',
+  chatTimestamp: '#9CA3AF',
+  patientRole: '#0066CC',
+  adminRole: '#00A896',
+  superRole: '#7C3AED',
+};
+
+export const spacing = {
+  xs: '4px',
+  sm: '8px',
+  md: '16px',
+  lg: '24px',
+  xl: '32px',
+  xxl: '48px',
+};
+
+export const borderRadius = {
+  small: '8px',
+  medium: '12px',
+  large: '16px',
+  xlarge: '24px',
+};
+
+export const shadows = {
+  card: '0 4px 6px rgba(0, 0, 0, 0.07)',
+  cardHover: '0 8px 15px rgba(0, 0, 0, 0.1)',
+  small: '0 2px 4px rgba(0, 0, 0, 0.05)',
+  button: '0 2px 8px rgba(0, 0, 0, 0.1)',
+};
+
+export default colors;
